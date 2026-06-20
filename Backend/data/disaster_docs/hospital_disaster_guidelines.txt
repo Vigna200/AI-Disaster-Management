@@ -1,0 +1,6 @@
+Hospital disaster response guidelines:
+- Activate hospital incident command, triage expansion, surge beds, blood supply, oxygen, and backup power.
+- Separate contaminated, infectious, trauma, and routine care flows when needed.
+- Track admissions, transfers, deaths, supplies, and staff availability.
+- Coordinate ambulance routing and referral hospitals.
+

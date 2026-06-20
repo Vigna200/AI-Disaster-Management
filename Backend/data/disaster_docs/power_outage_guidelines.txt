@@ -1,0 +1,6 @@
+Power outage response guidelines:
+- Prioritize hospitals, water supply systems, shelters, communication towers, and traffic control points.
+- Use generators safely outdoors and away from enclosed spaces to prevent carbon monoxide poisoning.
+- Warn residents to avoid fallen wires, flooded electrical panels, and unsafe repairs.
+- Coordinate restoration with utility crews and emergency command.
+

@@ -1,0 +1,6 @@
+Disaster logistics guidelines:
+- Track requested, dispatched, received, and consumed supplies at every relief point.
+- Prioritize water, food, medical supplies, shelter materials, fuel, rescue gear, and communication equipment.
+- Match vehicle type to terrain, road access, flood depth, and urgency.
+- Keep backup suppliers and staging areas outside the hazard zone.
+

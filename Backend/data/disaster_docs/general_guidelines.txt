@@ -1,0 +1,6 @@
+Disaster response coordination:
+- Confirm incident location, disaster type, population affected, access routes, and immediate life threats.
+- Establish a command point, triage zone, evacuation route, shelter site, supply area, and communication channel.
+- Track reports for duplicates, misinformation, unusual frequency, and missing location evidence.
+- Share public alerts with clear safety instructions and update them as conditions change.
+

@@ -1,0 +1,6 @@
+Search and rescue guidelines:
+- Rescue teams should work with local maps, last-seen information, marking systems, and safety officers.
+- Use boats, ropes, helmets, stretchers, cutting tools, lighting, and communication devices based on hazard type.
+- Stop operations when conditions become unsafe and resume after risk assessment.
+- Record rescued, missing, injured, and deceased persons with location details.
+

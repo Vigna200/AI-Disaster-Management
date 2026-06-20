@@ -1,0 +1,6 @@
+Emergency medical triage guidelines:
+- Use red, yellow, green, and black triage categories to prioritize limited medical resources.
+- Treat airway, breathing, circulation, severe bleeding, shock, burns, fractures, and dehydration first.
+- Establish patient transport logs and referral routes to hospitals.
+- Keep first aid, stretchers, ambulances, oxygen, IV fluids, and essential medicines ready.
+

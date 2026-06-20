@@ -1,0 +1,6 @@
+Damage assessment guidelines:
+- Record affected households, deaths, injuries, missing persons, damaged homes, blocked roads, and service disruption.
+- Capture location, time, photos if available, and verification status.
+- Separate rapid life-saving assessment from later compensation assessment.
+- Share verified summaries with incident command for resource planning.
+

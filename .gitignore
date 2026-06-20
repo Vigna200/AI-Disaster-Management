@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local databases and generated model artifacts
+*.db
+*.sqlite
+*.sqlite3
+Backend/disaster_response.db
+Backend/models/
+Backend/vectorstore/
+
+# Environment and secrets
+.env
+*.env
+!.env.example
+Backend/.env
+
+# Node / frontend
+node_modules/
+Frontend/node_modules/
+Frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker / runtime
+*.log
+celerybeat-schedule

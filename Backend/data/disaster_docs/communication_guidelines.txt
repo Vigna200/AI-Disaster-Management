@@ -1,0 +1,6 @@
+Emergency communication guidelines:
+- Public alerts should be short, location-specific, repeated, and available through multiple channels.
+- Mention what happened, who is affected, where to go, what to avoid, and emergency contacts.
+- Counter rumors quickly with verified updates from district authorities or incident command.
+- Keep responders on a shared radio, phone, or messaging channel with escalation rules.
+

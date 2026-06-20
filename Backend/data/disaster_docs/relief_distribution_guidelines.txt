@@ -1,0 +1,6 @@
+Relief distribution guidelines:
+- Use beneficiary lists, token systems, and priority queues for vulnerable households.
+- Distribute water, food, medicines, hygiene kits, blankets, baby supplies, and menstrual hygiene products.
+- Prevent crowding with multiple counters, clear signage, and public communication.
+- Record stock levels and unmet needs at each distribution point.
+
